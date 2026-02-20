@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kōhī — Japanese-Inspired Café</title>
+    <meta name="description" content="Kōhī — Japanese-inspired café. Refined coffee. Elevated moments." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Top Announcement -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span>Open Daily • 9:00 AM – 10:30 PM</span>
+        <span class="topbar__dot">•</span>
+        <span>Free Wi-Fi • Quiet Corners • Reservations Available</span>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="home">
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Kōhī Home">
+          <span class="brand__mark">KŌHĪ</span>
+          <span class="brand__sub">Japanese-Inspired Café</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav__toggleLine"></span>
+            <span class="nav__toggleLine"></span>
+            <span class="nav__toggleLine"></span>
+          </button>
+
+          <ul class="nav__menu" id="navMenu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="nav__cta">
+              <a class="btn btn--dark" href="#contact">Reserve</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content reveal">
+            <p class="eyebrow">Minimal • Calm • Crafted</p>
+            <h1>Refined coffee, <span class="soft">elevated</span> moments.</h1>
+            <p class="lead">
+              Kōhī is a Japanese-inspired café designed for slow sips, soft light, and carefully brewed cups.
+              Discover signature coffee, artisan bites, and a space that feels like a pause.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--dark" href="#menu">Explore Menu</a>
+              <a class="btn btn--ghost" href="#contact">Get Directions</a>
+            </div>
+
+            <div class="hero__badges">
+              <div class="badge">
+                <span class="badge__title">Signature Brew</span>
+                <span class="badge__value">Kyoto Dark Roast</span>
+              </div>
+              <div class="badge">
+                <span class="badge__title">Ambience</span>
+                <span class="badge__value">Quiet + Cozy</span>
+              </div>
+              <div class="badge">
+                <span class="badge__title">Best For</span>
+                <span class="badge__value">Dates • Work • Chill</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="card heroCard">
+              <div class="heroCard__img" role="img" aria-label="Coffee and minimal interior image"></div>
+              <div class="heroCard__meta">
+                <div>
+                  <p class="heroCard__kicker">Today’s Recommendation</p>
+                  <p class="heroCard__title">Matcha Velvet Latte</p>
+                </div>
+                <button class="btn btn--small btn--dark" id="openReserve">Reserve</button>
+              </div>
+            </div>
+
+            <div class="miniStats">
+              <div class="miniStat">
+                <p class="miniStat__num">4.8★</p>
+                <p class="miniStat__label">Average Rating</p>
+              </div>
+              <div class="miniStat">
+                <p class="miniStat__num">12+</p>
+                <p class="miniStat__label">Signature Items</p>
+              </div>
+              <div class="miniStat">
+                <p class="miniStat__num">Wi-Fi</p>
+                <p class="miniStat__label">Fast & Stable</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__wave" aria-hidden="true"></div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">About Kōhī</p>
+            <h2>Inspired by simplicity.</h2>
+            <p class="section__sub">
+              From hand-selected beans to quiet, minimal interiors—every detail is designed to feel calm, premium, and intentional.
+            </p>
+          </div>
+
+          <div class="aboutGrid">
+            <div class="aboutCard reveal">
+              <h3>Crafted Coffee</h3>
+              <p>We brew with precision—balanced flavors, clean finishes, and a signature roast you’ll remember.</p>
+            </div>
+            <div class="aboutCard reveal">
+              <h3>Minimal Atmosphere</h3>
+              <p>Soft lighting, warm neutrals, and comfortable seating—perfect for conversations or focus.</p>
+            </div>
+            <div class="aboutCard reveal">
+              <h3>Artisan Bites</h3>
+              <p>Curated plates and desserts that pair beautifully with coffee—simple, elegant, satisfying.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section class="section section--tint" id="menu">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">Menu</p>
+            <h2>Signature selections.</h2>
+            <p class="section__sub">Premium names, clean presentation, and prices that feel realistic for a high-end café.</p>
+          </div>
+
+          <div class="menuGrid">
+            <div class="menuCol reveal">
+              <h3 class="menuTitle">Signature Brews</h3>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Kyoto Dark Roast</p>
+                  <p class="menuItem__desc">Bold, smooth, chocolate finish.</p>
+                </div>
+                <p class="menuItem__price">₹240</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Matcha Velvet Latte</p>
+                  <p class="menuItem__desc">Creamy matcha with soft sweetness.</p>
+                </div>
+                <p class="menuItem__price">₹260</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Kōhī Signature Blend</p>
+                  <p class="menuItem__desc">Balanced roast, clean aftertaste.</p>
+                </div>
+                <p class="menuItem__price">₹250</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Iced Mocha Noir</p>
+                  <p class="menuItem__desc">Cold mocha with deep cocoa notes.</p>
+                </div>
+                <p class="menuItem__price">₹280</p>
+              </div>
+            </div>
+
+            <div class="menuCol reveal">
+              <h3 class="menuTitle">Artisan Plates</h3>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Japanese Egg Sando</p>
+                  <p class="menuItem__desc">Soft bread, creamy egg filling.</p>
+                </div>
+                <p class="menuItem__price">₹320</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Truffle Avocado Toast</p>
+                  <p class="menuItem__desc">Creamy avocado, subtle truffle aroma.</p>
+                </div>
+                <p class="menuItem__price">₹340</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Creamy Miso Pasta</p>
+                  <p class="menuItem__desc">Umami-rich, silky sauce.</p>
+                </div>
+                <p class="menuItem__price">₹380</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Herb Grilled Sandwich</p>
+                  <p class="menuItem__desc">Crisp grill, fresh herbs.</p>
+                </div>
+                <p class="menuItem__price">₹320</p>
+              </div>
+            </div>
+
+            <div class="menuCol reveal">
+              <h3 class="menuTitle">Desserts</h3>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Matcha Cheesecake</p>
+                  <p class="menuItem__desc">Light, creamy, green tea notes.</p>
+                </div>
+                <p class="menuItem__price">₹320</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Classic Tiramisu</p>
+                  <p class="menuItem__desc">Coffee-soaked layers, cocoa dust.</p>
+                </div>
+                <p class="menuItem__price">₹300</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Belgian Chocolate Tart</p>
+                  <p class="menuItem__desc">Rich chocolate, crisp base.</p>
+                </div>
+                <p class="menuItem__price">₹340</p>
+              </div>
+
+              <div class="menuItem">
+                <div>
+                  <p class="menuItem__name">Yuzu Citrus Slice</p>
+                  <p class="menuItem__desc">Bright, fresh, lightly sweet.</p>
+                </div>
+                <p class="menuItem__price">₹290</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="menuNote reveal">
+            <p>
+              Tip: replace prices and items based on the real café’s menu. Keeping this section clean makes the website feel premium.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">The Experience</p>
+            <h2>Designed for calm.</h2>
+            <p class="section__sub">These points increase trust and make customers feel confident before visiting.</p>
+          </div>
+
+          <div class="featureGrid">
+            <div class="feature reveal">
+              <span class="feature__icon">☕</span>
+              <h3>Premium Beans</h3>
+              <p>Hand-selected roasts with balanced flavor.</p>
+            </div>
+            <div class="feature reveal">
+              <span class="feature__icon">🪵</span>
+              <h3>Minimal Interiors</h3>
+              <p>Warm neutrals and clean design aesthetics.</p>
+            </div>
+            <div class="feature reveal">
+              <span class="feature__icon">🎶</span>
+              <h3>Ambient Music</h3>
+              <p>Soft, relaxing mood throughout the day.</p>
+            </div>
+            <div class="feature reveal">
+              <span class="feature__icon">📶</span>
+              <h3>Free Wi-Fi</h3>
+              <p>Work-friendly with comfortable seating.</p>
+            </div>
+            <div class="feature reveal">
+              <span class="feature__icon">✨</span>
+              <h3>Artisan Presentation</h3>
+              <p>Every cup and plate is camera-ready.</p>
+            </div>
+            <div class="feature reveal">
+              <span class="feature__icon">📍</span>
+              <h3>Easy Directions</h3>
+              <p>Google Maps embed + quick contact buttons.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section section--tint" id="gallery">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>Soft light. Clean lines.</h2>
+            <p class="section__sub">Replace these with your own café photos or high-quality free stock images.</p>
+          </div>
+
+          <div class="galleryGrid">
+            <div class="galleryItem reveal" data-label="Latte Art"></div>
+            <div class="galleryItem reveal" data-label="Minimal Interior"></div>
+            <div class="galleryItem reveal" data-label="Dessert Plate"></div>
+            <div class="galleryItem reveal" data-label="Pour Over"></div>
+            <div class="galleryItem reveal" data-label="Cozy Corner"></div>
+            <div class="galleryItem reveal" data-label="Evening Mood"></div>
+          </div>
+
+          <p class="tiny reveal">
+            Note: Images are CSS placeholders. To use real images, I’ll show you exactly what to replace after the code.
+          </p>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">Reviews</p>
+            <h2>Trusted by locals.</h2>
+            <p class="section__sub">Add real reviews later. For demo, realistic testimonials are enough.</p>
+          </div>
+
+          <div class="reviewGrid">
+            <div class="reviewCard reveal">
+              <p class="reviewCard__stars">★★★★★</p>
+              <p class="reviewCard__text">
+                “Kōhī feels like a boutique coffee lounge. The ambience is calm and premium.”
+              </p>
+              <p class="reviewCard__name">— Ananya</p>
+            </div>
+
+            <div class="reviewCard reveal">
+              <p class="reviewCard__stars">★★★★★</p>
+              <p class="reviewCard__text">
+                “Perfect for a quiet date. The matcha latte is smooth and the desserts are elite.”
+              </p>
+              <p class="reviewCard__name">— Rahul</p>
+            </div>
+
+            <div class="reviewCard reveal">
+              <p class="reviewCard__stars">★★★★☆</p>
+              <p class="reviewCard__text">
+                “Great place to work. Wi-Fi is stable and the seating is comfortable.”
+              </p>
+              <p class="reviewCard__name">— Keerthi</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section--tint" id="contact">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Visit Kōhī.</h2>
+            <p class="section__sub">Add your real address, phone, and map link here.</p>
+          </div>
+
+          <div class="contactGrid">
+            <div class="contactCard reveal">
+              <h3>Details</h3>
+
+              <div class="contactRow">
+                <span class="contactRow__label">Address</span>
+                <span class="contactRow__value">12 Main Street, Your City</span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__label">Phone</span>
+                <span class="contactRow__value"><a href="tel:+919876543210">+91 98765 43210</a></span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__label">WhatsApp</span>
+                <span class="contactRow__value"><a href="#" id="waLinkTop">Chat on WhatsApp</a></span>
+              </div>
+              <div class="contactRow">
+                <span class="contactRow__label">Hours</span>
+                <span class="contactRow__value">9:00 AM – 10:30 PM (Daily)</span>
+              </div>
+
+              <div class="contactActions">
+                <a class="btn btn--dark" href="tel:+919876543210">Call Now</a>
+                <a class="btn btn--ghost" href="#" id="waLinkBtn">WhatsApp</a>
+              </div>
+
+              <div class="divider"></div>
+
+              <h3>Quick Message</h3>
+              <form class="form" id="contactForm">
+                <label>
+                  <span>Name</span>
+                  <input type="text" name="name" placeholder="Your name" required />
+                </label>
+                <label>
+                  <span>Email</span>
+                  <input type="email" name="email" placeholder="your@email.com" required />
+                </label>
+                <label>
+                  <span>Message</span>
+                  <textarea name="message" rows="4" placeholder="Hi Kōhī, I want to reserve a table..." required></textarea>
+                </label>
+                <button class="btn btn--dark" type="submit">Send</button>
+                <p class="tiny">This demo uses mailto (no backend). You can switch to Netlify Forms later.</p>
+              </form>
+            </div>
+
+            <div class="mapCard reveal">
+              <h3>Location</h3>
+              <div class="mapFrame">
+                <!-- Replace src with your real Google Maps embed -->
+                <iframe
+                  title="Google Maps"
+                  src="https://www.google.com/maps?q=Hyderabad&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <div class="mapFooter">
+                <a class="btn btn--ghost" href="https://www.google.com/maps" target="_blank" rel="noreferrer">Open in Maps</a>
+                <button class="btn btn--dark" id="openReserve2">Reserve a Table</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <p class="footer__brand">KŌHĪ</p>
+          <p class="tiny">Japanese-Inspired Café • Minimal • Premium • Calm</p>
+        </div>
+        <div class="footer__links">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky WhatsApp -->
+    <a class="waFab" href="#" id="waFab" aria-label="Chat on WhatsApp">
+      <span class="waFab__dot"></span>
+      WhatsApp
+    </a>
+
+    <!-- Reserve Modal -->
+    <div class="modal" id="reserveModal" aria-hidden="true" role="dialog" aria-label="Reserve a table">
+      <div class="modal__overlay" data-close="true"></div>
+      <div class="modal__card">
+        <div class="modal__head">
+          <p class="modal__title">Reserve at Kōhī</p>
+          <button class="modal__close" data-close="true" aria-label="Close">✕</button>
+        </div>
+
+        <form class="modalForm" id="reserveForm">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Date</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>Time</span>
+            <input type="time" name="time" required />
+          </label>
+          <label>
+            <span>Guests</span>
+            <input type="number" name="guests" min="1" max="12" value="2" required />
+          </label>
+
+          <div class="modal__actions">
+            <button class="btn btn--dark" type="submit">Send on WhatsApp</button>
+            <button class="btn btn--ghost" type="button" data-close="true">Cancel</button>
+          </div>
+
+          <p class="tiny">
+            This will open WhatsApp with a pre-filled reservation message.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
